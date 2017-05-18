@@ -12,6 +12,23 @@ Minimum case: it's a website. Best case: It's either a PWA/SPA or a native app.
 
 I have a UML draft file. Since I made that I've been working toward a Neo4j model -- need to upload a data model exported from Neo4j db
 
+Current stack:
+- Neo4j : graph database
+- npm : package manager
+- ejs : templating
+- express : web framework
+
+npm packages to add:
+- ? : authentication and user roles/permissions
+- ? : facebook graph access
+- ? : touch/drag and drop form edits and submissions (for more interesting UX possibilities)
+
+Planned stack modifications:
+- D3 : visualizations
+- Vue maybe : replace express, facilitate SPA 
+- Laravel maybe : replace ejs
+
+
 # UX concepts
 
 User stories
@@ -20,5 +37,5 @@ Facebook integration
 
 # Milestones
 
-
-# Progress notes
+Planning to track all milestones and progress using github issues
+- need to set that up
