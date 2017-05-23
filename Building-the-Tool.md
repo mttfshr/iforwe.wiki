@@ -100,8 +100,10 @@ Timeline is a collection of venues and dates -- not sure yet how that will get b
 | Node | relationship | Node |
 | --- | --- | --- |
 | Artist | :MEMBER_OF |  Group | 
+| Artist | :FAN_OF |  Group | 
 | Artist | :FOUNDER_OF |  Group |  
 | Artist | :ALIAS_OF |  Group | 
+| Artist | :FAN_OF |  Project | 
 | Artist | :HAS_TIMELINE |  Timeline | 
 | GroupRep | :EDITOR_OF |  Group {role: rep} | 
 | Group | :ALIAS_OF |  Group | 
@@ -116,6 +118,9 @@ Timeline is a collection of venues and dates -- not sure yet how that will get b
 | Project | :PRODUCED_AT |  Venue | 
 | Project | :PRESENTED_AT |  Venue {date: date} | 
 | Project | :HAS_TIMELINE |  Timeline |
+| User | :FAN_OF |  Group | 
+| User | :FAN_OF |  Project | 
+
 
 # UX concepts
 
