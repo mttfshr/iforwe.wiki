@@ -97,7 +97,7 @@ Timeline is a collection of venues and dates -- not sure yet how that will get b
 ## Node relationships
 
 | Node | relationship | Node |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Artist | :MEMBER_OF |  Group | 
 | Artist | :FOUNDER_OF |  Group |  
 | Artist | :ALIAS_OF |  Group | 
