@@ -28,7 +28,12 @@ Planned stack modifications:
 Neo4j is a graph database, and is structured via nodes and relationships (also think of these as vertices and edges). Both nodes and relationships can have properties. Nodes can also have one or more labels (roles).
 
 ## Current schema:
+
+You can check out the interactive browser here: [http://hobby-jchojlaijildgbkedoidgipl.dbs.graphenedb.com:24789/browser/](http://hobby-jchojlaijildgbkedoidgipl.dbs.graphenedb.com:24789/browser/)
+
+
 ### Nodes
+
 
 Properties (if in **bold** app will attemp to get prop from Facebook profile)
 
