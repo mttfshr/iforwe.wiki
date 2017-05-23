@@ -106,7 +106,8 @@ Timeline is a collection of venues and dates -- not sure yet how that will get b
 | Group | :ALIAS_OF |  Group | 
 | Group | :PARENT_OF |  Group | 
 | Group | :CHILD_OF |  Group |   
-| Group | :SIBLING_OF |  Group |  
+| Group | :SIBLING_OF |  Group | 
+| Group | :MODELED_AFTER |  Group |  
 | Group | :PRODUCED |  Project | 
 | Group | :STUDIO_AT |  Venue | 
 | Group | :HAS_TIMELINE |  Timeline | 
