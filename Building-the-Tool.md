@@ -22,7 +22,7 @@ npm packages to add:
 - ? : touch/drag and drop form edits and submissions (for more interesting UX possibilities)
 
 Planned stack modifications:
-- D3 : visualizations
+- Alchemy.js : presentation
 
 # Data schema
 Neo4j is a graph database, and is structured via nodes and relationships (also think of these as vertices and edges). Both nodes and relationships can have properties. Nodes can also have one or more labels (roles).
