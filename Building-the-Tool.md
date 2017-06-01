@@ -11,18 +11,21 @@ Minimum case: it's a website. Best case: It's either a PWA/SPA or a native app.
 # Architecture concepts
 
 Current stack:
-- Neo4j : graph database
-- npm : package manager
-- ejs : templating
-- express : web framework
-- passport : auth strategies (facebook)
 
-npm packages to add:
-- jwt : user roles/permissions
-- ? : touch/drag and drop form edits and submissions (for more interesting UX possibilities)
+Neo4j : graph database
 
-Planned stack modifications:
-- Alchemy.js and/or D3.js: presentation
+Nuxt : application framework in Vue.js ecosystem, so that includes:
+- Vue.js : client side view renders and templating
+- Node.js : server side 
+- Express : web framework
+- express-session : to talk to neo4j driver over bolt protocol
+
+Auth0 : auth and roles, which is a service using JWT (Auth0 is handling Facebook login) 
+
+still to add:
+- Bueify (?) : components and UI library
+- hammer.js : touch/drag and drop form edits and submissions (for more interesting UX possibilities)
+- Alchemy.js and/or D3.js: graph presentation
 
 # Data schema
 Neo4j is a graph database, and is structured via nodes and relationships (also think of these as vertices and edges). Both nodes and relationships can have properties. Nodes can also have one or more labels (roles).
@@ -120,15 +123,3 @@ Timeline is a collection of venues and dates -- not sure yet how that will get b
 | Project | :HAS_TIMELINE |  Timeline |
 | User | :FAN_OF |  Group | 
 | User | :FAN_OF |  Project | 
-
-
-# UX concepts
-
-User stories
-
-Facebook integration
-
-# Milestones
-
-Planning to track all milestones and progress using github issues
-- need to set that up
